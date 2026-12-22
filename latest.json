@@ -1,8 +1,8 @@
 {
-  "version": "2.2.13",
-  "tag": "v2.2.13",
-  "url": "https://github.com/Phuongthao888/AutoFillWord-releases/releases/download/v2.2.13/AutoFillWord-Setup-2.2.13.exe",
-  "sha256": "6f5635fa4af744e896f109aa4a9b67d29c348592c528a8648fbcd59842bb6dfb",
-  "notes": "- Số tiền trong Word lấy y hệt số Google Sheet đang hiển thị (#30)",
-  "published_at": "2026-11-26T08:43:21Z"
+  "version": "2.2.14",
+  "tag": "v2.2.14",
+  "url": "https://github.com/Phuongthao888/AutoFillWord-releases/releases/download/v2.2.14/AutoFillWord-Setup-2.2.14.exe",
+  "sha256": "9a2313fbb559bded6572bad4c75aef263dc4f4dfd3e82767442e730efc68d367",
+  "notes": "- Đăng nhập MISA theo giao diện mới: email -> Tiếp tục -> mật khẩu -> Đ… (#31)",
+  "published_at": "2026-12-22T10:04:04Z"
 }
